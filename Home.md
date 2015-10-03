@@ -5,3 +5,4 @@ We're managing tasks on Trello. Check out the current board [here](https://trell
 
 ### Meeting Minutes
 * [Sep 24, 2015](https://github.com/stevejarvis/sup/wiki/Meeting-Minutes-092415)
+* [Oct 02, 2015](https://github.com/or-drop-tables-team/sup/wiki/Meeting-Minutes-100215)
