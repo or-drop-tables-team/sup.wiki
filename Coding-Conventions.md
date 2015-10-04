@@ -1,6 +1,6 @@
 Code Conventions
 
-Follow the standard Google Java Style, found [(https://google.github.io/styleguide/javaguide.html](here), with a single exception of indentation.  Default indentation (4 spaces) can be used instead of 2 spaces for each block.
+Follow the standard Google Java Style, found [here](https://google.github.io/styleguide/javaguide.html), with a single exception of indentation.  Default indentation (4 spaces) can be used instead of 2 spaces for each block.
 
 Some highlights of the style:
 [*]Braces are K&R style.  This means the opening brace is on the same line as the code beginning the block, and the closing brace is on its own line.
