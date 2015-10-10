@@ -1,4 +1,5 @@
 ' or drop tables; --team
+
 October 5, 2015  
 9:00 pm – 9:30 pm  
 Hall outside classroom
