@@ -8,8 +8,7 @@ Hall outside classroom
 * Steve   
 * Colin 
 * Zhen  
-* Ismail  
-* Mubing  
+* Ismail    
 * Ye  
 
 ### Other Commitments:
