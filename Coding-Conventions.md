@@ -1,4 +1,4 @@
-Code Conventions
+## Code Conventions
 
 Follow the standard Google Java Style, found [here](https://google.github.io/styleguide/javaguide.html), with a single exception of indentation.  Default indentation (4 spaces) can be used instead of 2 spaces for each block.
 
@@ -13,3 +13,12 @@ Some highlights of the style:
 * Falling through a switch requires a comment to indicate intention to fall through, all switch statements require a default case even if unused.
 * Classes are 1 per file.  Create new files for additional classes.
 * Classes are UpperCamelCase.
+
+### How to make Eclipse do spaces!
+Eclipse is maddening here, and has a couple fake options that make it sound like it might maybe insert spaces, but it's just toying with you. To make it actually insert spaces:
+
+1. Open Preferences
+2. Expand "Java" -> "Code Style" -> "Formatter"
+3. Click "New..." to make a new profile, name it whatever you like
+4. Change the dropdown "Tab Policy:" to "Spaces Only"
+5. Set that formatter as your active formatter (might happen automatically after saving)
