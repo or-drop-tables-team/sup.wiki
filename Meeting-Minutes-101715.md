@@ -27,7 +27,7 @@ Use Trello more actively.
   
 ### Meeting 2:  
 October 17, 2015  
-3:00 - 7:00
+3:00 - 7:00  
 Ismail's House  
 
 ### Attending:  
