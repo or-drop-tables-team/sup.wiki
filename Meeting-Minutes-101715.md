@@ -27,7 +27,7 @@ Use Trello more actively.
   
 ### Meeting 2:  
 October 17, 2015  
-3:00 -   
+3:00 - 7:00
 Ismail's House  
 
 ### Attending:  
@@ -44,7 +44,7 @@ Ismail's House
 Went over socket and printwrapper functionality in Java (a lot of the groundwork has been done in Java for this type of program for us, which is very helpful).  
 Group members confirmed some of each others' pull requests to fulfill the code review, and the group discussed some of the other requests that weren't merged this meeting.  This also brought up merge conflicts as both a concept and a issue to be aware of when pulling (previous pull requests hadn't run into this issue yet).  
 Talked about client side architecture.  The client needs to have multiple threads - one that waits reading messages from the server and one that waits reading input from the user.  
-Documentation and other more formal aspects of the software engineering were worked on.  The presentation was briefly discussed and initialized.  
+Documentation and other more formal aspects of the software engineering were worked on.  The presentation was briefly discussed, initialized and worked on.  
 A lot of coding was done collaboratively if people needed help, and alone otherwise.  
   
 ### Actions:  
