@@ -21,20 +21,20 @@ The contacts list is currently everyone who is online.  A created contacts list 
 If/when a contacts list is implemented, it will be a list of people who accept a contacts request (another message for the server to handle).  The other user can choose to accept/reject the contact request, and messages cannot be sent to users not on a contacts list.  Side note: From a security standpoint, saving the contacts lists locally means a user could find and edit that list (especially if it is plaintext).  For this reason, the receiving client will reject any messages from users not on their contacts list (which doubles as a spam filter feature).  
 In mentioning security, given that it is the 3rd iteration's task, it is important to look ahead at the options/libraries available.  Also worth keeping code open ended for when the security has to be integrated.  
 Tasks are beginning to go up onto trello for the next iteration, in addition to finishing/cleaning up tasks from the previous iterations.  
-*Documentation to write*  
+**Documentation to write**  
 * All protocol documentation  
 * Error codes  
 * Documenting the code itself -> might be able to do this by commenting the code in such a way that a autodocumentation parser can be applied.  
 * Architectural Design  
 * Class documentation and other modeling using UML  
 * "Requirements" documentation that may end up being more of Capabilities documentation  
-*Code to write*  
+**Code to write**  
 * GUI  
 * Finishing/cleaning first sprints code  
 * Put error codes into the common library, so errors can be returned as numbers only and not necessarily a string  
 * Have the contact list update procedure be called from the client side instead of initiated server side.  
 
-*What went well/poorly from the first sprint:*  
+**What went well/poorly from the first sprint:**  
 The coding itself generally went well.  There was a lot of difficulty both using github in general as well as the large number of merge conflicts that arose from having 6 people code simultaneously.  This should hopefully be fixed with the diversification of roles.  People liked the tasks being split into easily digestable bites, but there was a lot of overlap in the first phase.  This was also the case because there was intially 0 code, so everyone was writing from scratch.  From now own, people can work on more specific parts of the code leading to hopefully fewer merge conflicts.  
 Communication is another sticking point.  Hopefully using slack and simply having people be more responsive will help.  Phone numbers will go into slack chat for quicker communication.  More descriptiveness in github pull requests to allow people to evaluate the changers more easily.  Pull requests will also be enforced, so that people cannot accidently change the master code without a code review.  
 Mockup UIs were designed.  These were drawn on paper, but a wire version was made shortly following the meeting and attached online.  There are both multiwindow and single window versions, with the multiwindowed version prefered.  People took a task at the end of the meeting, with some tasks left untaken (to be taken over the next few weeks instead of assigning all tasks at the start).    
