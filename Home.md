@@ -8,3 +8,4 @@ We're managing tasks on Trello. Check out the current board [here](https://trell
 * [Oct 02, 2015](https://github.com/or-drop-tables-team/sup/wiki/Meeting-Minutes-100215)
 * [Oct 05, 2015](https://github.com/or-drop-tables-team/sup/wiki/Meeting-Minutes-100515)
 * [Oct 17, 2015](https://github.com/or-drop-tables-team/sup/wiki/Meeting-Minutes-101715)
+* [Oct 23, 2015](https://github.com/or-drop-tables-team/sup/wiki/Meeting-Minutes-102315)
