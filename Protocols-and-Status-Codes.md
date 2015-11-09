@@ -27,7 +27,7 @@ The major current status codes include:
 * 031: To-user received message  
 * 131: User offline (Message not delivered)  
 * 132: User not a contact (Message not delivered) [Sent from server back to client if: ]  
-* 232: From-user not a contact (Message not received)	[Sent from client to server to reject message]  
+* 232: From-user not a contact (Message not received) [Sent from client to server to reject message]  
 
 
 ### General Protocols:  
