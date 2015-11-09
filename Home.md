@@ -10,6 +10,7 @@ We're managing tasks on Trello. Check out the current board [here](https://trell
 * [Oct 17, 2015](https://github.com/or-drop-tables-team/sup/wiki/Meeting-Minutes-101715)
 * [Oct 23, 2015](https://github.com/or-drop-tables-team/sup/wiki/Meeting-Minutes-102315)
 * [Oct 26, 2015](https://github.com/or-drop-tables-team/sup/wiki/Meeting-Minutes-102615)
+* [Nov 06, 2015](https://github.com/or-drop-tables-team/sup/wiki/Meeting-Minutes-110615)
 
 ### Documentation
 * [Branches and Pull Requests](https://github.com/or-drop-tables-team/sup/wiki/Branching-and-Pull-Requests)
