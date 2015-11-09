@@ -16,3 +16,4 @@ We're managing tasks on Trello. Check out the current board [here](https://trell
 * [Branches and Pull Requests](https://github.com/or-drop-tables-team/sup/wiki/Branching-and-Pull-Requests)
 * [Coding Conventions](https://github.com/or-drop-tables-team/sup/wiki/Coding-Conventions)
 * [Mockups V1](https://github.com/or-drop-tables-team/sup/wiki/UI-Mockup-Images)
+* [Protocols and Status Codes](https://github.com/or-drop-tables-team/sup/wiki/Protocols-and-Status-Codes)
