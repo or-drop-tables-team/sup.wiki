@@ -2,7 +2,7 @@ or drop tables Team
 
 Meeting Minutes 11/20/15  
 3:00 - 4:00  
-Mugar Library  
+GSU second floor  
 
 ### Attending  
 * Steve - Facilitator  
