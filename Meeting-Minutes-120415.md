@@ -15,10 +15,10 @@ GSU second floor
 * Colin
 
 ### Topics Discussed  
-First we talked about improving GUI window. Symbols from input of the username should be prevented, and there will only be plain text on login window.
+First, we talked about how to implementing user authentication (username/password) and secured channels (application messages are encrypted, cannot be spied on).
+
+Then we talked about improving GUI window. Symbols from input of the username should be prevented, and there will only be plain text on login window.
 
 Second, the final documentation should be integrated with GUI class diagram, which is updated in the 3rd sprint. Our documentation should be complete and uploaded by the next Monday.
 
 Third，since we need to prepared for the final presentation, we then talked about what we learnt from this project.
-
-Last but not the least, though there will be a lot to be work on, time is limited. So we will finish the login password part as the method to secure the chatting channel. 
